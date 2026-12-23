@@ -77,4 +77,6 @@ Progress lives in `data/starlight.sqlite3`. Stop the server before backing up th
 
 Run `python3 -m unittest discover` and `python3 content.py check` from the project root. Use original examples and disposable progress for tests and screenshots. See [AGENTS.md](AGENTS.md) for a map of the code and a checklist for changes.
 
-[MIT license](LICENSE) · [Bundled dependencies and artwork](THIRD_PARTY.md)
+## License
+
+Starlight Academy and the example lesson packs are licensed under the [Apache License, Version 2.0](LICENSE). See [NOTICE](NOTICE) for attribution. The [bundled fonts and chess library](THIRD_PARTY.md) retain their own licenses.
