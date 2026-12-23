@@ -1,0 +1,96 @@
+.wb-menu .drill-row .pic-icon{margin:0}
+.wb-menu .drill-row{padding:10px}
+.cards-link .pic-icon{height:35px;width:35px}
+.wb-scene{width:100%;display:grid;gap:12px;justify-items:center;align-items:center;
+  font:600 clamp(25px,5vw,34px)/1.12 Fredoka,Nunito,sans-serif;--token:clamp(30px,8.4vw,46px)}
+.math-ex .wb-scene{margin:20px auto}
+.wb-scene small{font:800 15px Nunito,sans-serif;color:var(--muted)}
+.wb-group{display:grid;grid-template-columns:repeat(var(--columns),var(--token));gap:3px;justify-content:center;align-content:center}
+.wb-token{display:grid;place-items:center;position:relative;border-radius:10px;width:var(--token);height:var(--token)}
+.wb-token .pic-icon{width:100%;height:100%}
+.wb-token[aria-pressed=true]{background:#ffdfa1;box-shadow:0 0 0 2px #bd6f18}
+.wb-token[aria-pressed=true] svg{opacity:.62}
+.wb-cut{position:absolute;width:100%;height:100%;inset:0}
+.wb-cut:after,.wb-cut:before{content:'';position:absolute;left:0;width:100%;height:4px;top:47%;border-radius:5px;background:#b32227;transform:rotate(45deg);box-shadow:0 0 0 1px #fff}
+.wb-cut:after{transform:rotate(-45deg)}
+.wb-pairs,.wb-blocks,.wb-add,.wb-places,.wb-before{display:flex;align-items:center;justify-content:center;gap:12px;width:100%}
+.wb-pairs,.wb-blocks,.wb-add{--token:clamp(18px,3.9vw,40px);margin-top:0;align-items:stretch;flex-wrap:nowrap}
+.wb-pairs>*,.wb-blocks>.wb-group,.wb-add>.wb-group{display:grid;place-items:center;padding:8px;border-radius:14px;background:white;border:2px solid #ccdded}
+.wb-pairs>*,.wb-blocks>.wb-group{flex:1}
+.wb-pairs button.soft{padding:12px 0;border-color:#acc9ed}
+.wb-pairs button.soft:hover:not(:disabled){background:#dfedff;border-color:var(--blue)}
+.wb-pairs button.yes{opacity:1;background:#b5f2d5;border-color:var(--teal)}
+.wb-blocks>.wb-group:last-child,.wb-add>.wb-group:last-child{background:#fff1d6;border-color:#f3d9a3}
+.wb-add b{align-self:center}
+.wb-before b,.wb-parts b{border-radius:15px;background:#d5e9ff;min-width:1.9em;padding:9px}
+.wb-before b:first-child,.wb-parts b:last-child{background:#ffe099}
+.wb-places{font:800 16px Nunito,sans-serif;gap:4px}
+.wb-places>*{display:block;background:#d5e9ff;padding:6px 14px;border-radius:12px}
+.wb-places>*+*{background:#ffe6b8}
+.wb-places b{display:block;font-size:24px}
+.wb-parts{display:grid;gap:10px;align-items:center;grid-template-columns:auto auto 30px auto;grid-template-rows:auto auto;--token:clamp(20px,5vw,34px)}
+.wb-parts>.wb-group{justify-self:start}
+.wb-parts>.wb-group:nth-child(2){grid-row:2;padding-top:7px;border-top:2px dashed #7490ae}
+.wb-parts b:nth-of-type(2){grid-row:2;grid-column:2}
+.wb-parts>svg,.wb-parts b:last-child{grid-area:1/3/3/4}
+.wb-parts b:last-child{grid-column:4}
+.wb-parts>svg{height:100%;width:100%}
+.wb-trail{position:relative;display:grid;gap:11px;--circle:clamp(34px,9vw,50px);font-size:clamp(19px,4vw,25px)}
+.wb-trail>.pic-icon{position:absolute;width:var(--circle);height:var(--circle);right:100%;top:0}
+.wb-trail div{display:flex;position:relative;gap:5px}
+.wb-trail div:nth-of-type(even){flex-direction:row-reverse}
+.wb-trail div:not(:last-child):after{content:'';position:absolute;right:calc(var(--circle)/2 - 4px);bottom:-12px;background:#65a852;width:8px;height:13px}
+.wb-trail div:nth-of-type(even):after{left:calc(var(--circle)/2 - 4px)}
+.wb-step{display:grid;place-items:center}
+.wb-trail b{width:var(--circle);height:var(--circle);background:#d7f4c6;border:2px solid #89bd65;border-radius:50%;color:#274b2f}
+.wb-trail b.gap{background:#ffe598;border-color:#ecaf38;color:var(--ink)}
+/* Picture addition uses the same two colours for the pictures and their addends. */
+.wb-cards,.wb-sum{display:flex;align-items:center;gap:clamp(10px,3vw,22px)}
+.wb-dot-card{
+  --token:clamp(25px,8.5vw,42px);display:grid;grid-template:repeat(3,var(--token))/repeat(3,var(--token));
+  border:2px solid #6795cb;background:#f7fbff;padding:7px;border-radius:15px;color:#245797
+}
+.wb-dot-card+.wb-dot-card{background:#fff7e7;border-color:#daa34b;color:#9a520d}
+.wb-dot-card .wb-pip{border-radius:50%}
+.wb-pip:before{content:'';width:62%;height:62%;border-radius:50%;background:currentColor}
+.wb-pip[aria-pressed=true]{box-shadow:inset 0 0 0 2px #17716a;background:#b8efdf;color:#11554e}
+.wb-menu .wb-dot-card{--token:10px;padding:3px;border-radius:9px}
+.wb-answer{
+  display:grid;place-items:center;min-width:1.78em;height:1.45em;border-radius:10px;
+  border:2px solid #b7883b;background:#fff;line-height:1
+}
+.wb-answer:empty{border-style:dashed;background:#fff7df}
+.wb-sum{gap:.35em}
+.wb-sum b:not(.wb-answer){min-width:1.35em;padding:5px;border-radius:12px}
+.wb-sum b:first-child,.wb-stack .wb-term:first-of-type{background:#dcecff;color:#1e518f}
+.wb-sum b:nth-child(2),.wb-stack .wb-term:nth-of-type(2){background:#ffe7b6;color:#82440c}
+.wb-stack{
+  display:grid;align-items:center;grid-template-columns:auto auto 2.75em;
+  gap:8px;--token:clamp(20px,6.35vw,42px);font-variant-numeric:tabular-nums
+}
+.wb-stack .wb-group{
+  gap:2px;justify-content:start;background:#f7fbff;border:2px solid #91b8e1;
+  border-radius:12px;padding:5px
+}
+.wb-stack .wb-group:nth-child(4){background:#fff7e7;border-color:#ebbf73}
+.wb-arrow{display:grid;color:#37669c}
+.wb-stack .wb-arrow:nth-child(5){color:#92550e}
+.wb-term{border-radius:10px;padding:.18em .26em;text-align:right;font-family:Nunito,sans-serif;font-weight:900}
+.wb-term span{float:left}
+.wb-line{grid-column:3;display:flex;justify-content:flex-end;border-top:3px solid var(--ink);padding-top:7px}
+.wb-line .wb-answer{width:100%;justify-items:end;padding-right:.2em;font-family:Nunito,sans-serif;font-weight:900}
+@media(max-width:570px){
+  .wb-pairs,.wb-blocks,.wb-add{gap:6px;--token:clamp(18px,6vw,32px)}
+  .wb-add{--token:clamp(17px,5.45vw,30px)}
+  .wb-pairs>*,.wb-blocks>.wb-group,.wb-add>.wb-group{padding:6px 2px}
+  .wb-add .wb-group,.wb-pairs .wb-group,.wb-blocks .wb-group{gap:1px}
+  .wb-parts{font-size:21px;gap:5px;grid-template-columns:auto auto 22px auto;--token:clamp(20px,6.4vw,30px)}
+  .wb-parts b{padding:6px}
+  .wb-trail{margin-left:var(--circle)}
+  .wb-page-4 .wb-pairs{flex-direction:column;--token:clamp(29px,8vw,38px)}
+  .wb-page-4 .wb-group{justify-self:start;padding-left:10px;grid-template-columns:repeat(5,var(--token))}
+  .wb-page-2{--token:clamp(40px,10vw,46px)}
+  .wb-stack{gap:6px}
+  .wb-stack .wb-group{padding:4px}
+  .wb-arrow svg{width:21px}
+}

@@ -1,0 +1,97 @@
+.page.ab-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: min(788px, calc(100% - 24px));
+  margin-top: 0;
+  padding: 20px clamp(10px, 3vw, 26px) 24px;
+}
+.ab-page h1, .ab-nav {grid-area: 1 / 1; align-self: center}
+.ab-page h1 {margin: 0 54px; font-size: clamp(22px, 4.8vw, 34px)}
+.ab-nav {display: flex; justify-content: space-between; pointer-events: none}
+.ab-arrow.soft {min-height: 44px; width: 46px; padding: 0; pointer-events: auto}
+.ab-listen {font: inherit; min-height: 46px; line-height: 1.08}
+.ab-listen svg {color: var(--blue)}
+.ab-hint {margin: 8px auto 14px; color: var(--muted); text-wrap: balance}
+.ab-pair {display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px}
+.ab-card {
+  --ab-color: #2858a5;
+  --ab-tint: #e5f1ff;
+  border: 2px solid #c2d8ee;
+  border-radius: 18px;
+  background: white;
+  overflow: hidden;
+  color: var(--ab-color);
+}
+.ab-lower, .ab-count {--ab-color: #106e63; --ab-tint: #d9f5e9; border-color: #b8e4d8}
+.ab-card h2 {font-size: clamp(17px, 3vw, 20px); padding: 8px; background: var(--ab-tint)}
+.ab-pad {
+  width: 100%;
+  max-width: clamp(220px, 32vh, 330px);
+  margin: auto;
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+.ab-rule {stroke: #a2b9d5; stroke-width: .95}
+.ab-guide {opacity: .22}
+.ab-ink {color: #ad471b}
+.ab-playing .ab-ink {visibility: hidden}
+.ab-drawn .ab-strokes {opacity: .12}
+.ab-playing .ab-strokes {opacity: 1}
+.ab-count > div {display: grid; align-content: center; height: calc(100% - 40px); gap: 14px}
+.ab-stars {display: grid; gap: 5px; grid-template-columns: repeat(5, 1fr); width: 92%; max-width: 284px; margin: auto}
+.ab-stars i {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border: 1px solid #c2d8e9;
+  border-radius: 8px;
+  background: #f3f8fd;
+}
+.ab-stars svg {width: 78%; height: 78%; color: #ffca53; stroke: #a26512; stroke-width: 1.5}
+.ab-count b {font: 600 clamp(24px, 4vw, 34px) Fredoka,Nunito,sans-serif}
+.ab-tip {font-size: 16px; color: var(--muted); margin: 10px auto; text-wrap: balance}
+.ab-tools {display: flex; align-items: center; justify-content: center; gap: 18px; margin-bottom: 22px}
+.ab-tools .soft {min-height: 44px; padding: 8px 20px; font-size: 17px}
+.ab-tools .ab-replay {background: var(--gold); color: var(--ink); box-shadow: 0 4px 0 #dc922b}
+.ab-pause {width: 50px}
+.ab-pick {display: flex; flex-wrap: wrap; justify-content: center; gap: 5px}
+.ab-pick + .ab-pick {margin-top: 10px}
+.ab-pick button {
+  width: calc((100% - 60px) / 13);
+  min-height: 44px;
+  background: white;
+  border: 1.5px solid #c7d9ed;
+  border-radius: 11px;
+  color: #214c87;
+  gap: 0;
+}
+.ab-pick .letter-shape {width: 58%; height: auto; margin: 0 -6%}
+.ab-pick .letter-shape + .letter-shape {color: var(--teal)}
+.ab-pick [aria-pressed=true] {
+  background: #ffe7a0;
+  border: 2px solid #b87010;
+  box-shadow: 0 2px #b87010;
+}
+@media (hover: hover) {
+  .ab-pick [aria-pressed=false]:hover {background: #e8f2ff; border-color: var(--blue)}
+  .ab-listen:hover {color: var(--blue)}
+}
+@media (max-width: 704px) {
+  .ab-pick button {width: calc((100% - 30px) / 7); max-width: 65px}
+  .ab-pick + .ab-pick button {width: calc((100% - 20px) / 5)}
+  .ab-pair {gap: 7px}
+  .ab-hint, .ab-tip {font-size: 15px}
+  .ab-tools {gap: 10px}
+  .ab-tools .soft {padding: 8px 12px; font-size: 16px}
+}
+@media (max-width: 412px) {
+  .ab-pick button {width: calc((100% - 25px) / 6)}
+  .ab-tools .soft {padding: 7px 10px; gap: 5px}
+}
+@media (max-width: 338px) {
+  .ab-pick button {width: calc((100% - 20px) / 5)}
+  .ab-page h1 {font-size: 19px}
+}

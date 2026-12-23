@@ -1,0 +1,207 @@
+/* Keep the fraction bar, both numbers and their spoken label together. */
+.fr-number {
+  display: inline-grid;
+  vertical-align: middle;
+  justify-items: stretch;
+  margin: .04em .12em;
+  font: 900 .88em/1 Nunito,sans-serif;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+.fr-number > span {padding: .08em .15em}
+.fr-number > span + span {border-top: .09em solid currentColor}
+.fr-mixed {white-space: nowrap}
+.fr-diagram, .fr-work, .fr-paint {--shade: #68aff1; --edge: #265583}
+.fr-diagram {display: grid; gap: 8px; margin: 18px auto; width: 100%}
+.fr-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  gap: 12px;
+  position: relative;
+}
+.fr-card:nth-child(2) {--shade: #50c6a1; --edge: #196557}
+.fr-card:nth-child(3) {--shade: #ffbf5a; --edge: #925116}
+.fr-card:nth-child(4) {--shade: #b3a3ec; --edge: #584880}
+.fr-label {color: var(--edge); width: 58px; font-size: 20px; line-height: 1.12}
+.fr-model {flex: 1; min-width: 0; width: 100%}
+.fr-model, .fr-work {text-align: center}
+.fr-pies, .fr-bottles {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: clamp(5px, 1.8vw, 18px);
+}
+.fr-pies .fr-card, .fr-bottles .fr-card {width: min(42%, 178px); flex-direction: column-reverse; gap: 4px}
+.fr-pies .fr-label, .fr-bottles .fr-label {width: auto}
+.fr-pie, .fr-bottle {width: 100%; max-width: 185px; margin: auto}
+.fr-bottle {max-width: 108px}
+.fr-pie .fr-filled, .fr-bottle .fr-filled {fill: var(--shade)}
+.fr-pie [data-fr] {cursor: pointer; touch-action: manipulation}
+.fr-pie [data-fr]:focus-visible {stroke: #19335d; stroke-width: 3; outline: 0}
+
+/* The width of a whole stays fixed, including the empty second bar when
+   an amount smaller than one is compared to an amount greater than one. */
+.fr-bar {display: flex; gap: 5px; width: 100%}
+.fr-bar > div {
+  display: grid;
+  grid-template-columns: repeat(var(--parts), minmax(0,1fr));
+  flex: 1;
+  min-width: 0;
+  height: 42px;
+  border: 2px solid var(--edge);
+  border-radius: 8px;
+  background: white;
+  overflow: hidden;
+}
+.fr-bar > div > * + * {border-left: 1.5px solid var(--edge)}
+.fr-bar .fr-filled {background: var(--shade)}
+.fr-bar .fr-added {background: #ffd36a}
+.fr-bar .fr-empty {background: #e9eef4}
+.fr-bar .fr-cut {background: repeating-linear-gradient(135deg, white 0 6px, #f6c1ab 6px 10px)}
+.fr-bar button:focus-visible {outline: 3px solid #1a3759; outline-offset: -4px}
+.fr-bar button:active {transform: none}
+.fr-walls {gap: 2px}
+.fr-walls .fr-bar > div {height: 37px}
+.fr-axis {
+  margin: 19px 14px 34px;
+  height: 3px;
+  border-radius: 6px;
+  background: #395979;
+  color: #395979;
+  position: relative;
+}
+.fr-axis > * {position: absolute; top: 50%; transform: translate(-50%,-50%)}
+.fr-axis i {background: currentColor; height: 14px; width: 2px}
+.fr-axis i.fr-major {width: 3px; height: 22px}
+.fr-major b {position: absolute; top: 100%; left: 50%; transform: translateX(-50%); font-size: 17px}
+.fr-dot {
+  width: 18px;
+  height: 18px;
+  border: 2.5px solid var(--edge);
+  background: var(--shade);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px white;
+}
+.fr-pin {height: 29px; width: 6px; background: #dd8a16; border-radius: 8px}
+
+.math-ex .fr-practice h1.story {max-width: 590px; font-size: clamp(21px, 3.1vw, 29px); text-wrap: balance}
+.fr-comparison {display: block; margin-top: 10px}
+.fr-comparison i {
+  display: inline-block;
+  background: white;
+  border: 2px dashed #8b6524;
+  border-radius: 8px;
+  width: 1.45em;
+  height: 1.45em;
+  margin: 0 .6em;
+  vertical-align: middle;
+}
+.fr-paint {margin-top: 18px}
+.fr-paint .fr-bar > div {height: 64px}
+.fr-paint small {color: var(--muted); margin-top: 8px}
+.fr-practice .fr-choices {gap: 12px; margin-top: 16px}
+.fr-choices button.soft {min-width: 84px; min-height: 62px; font-size: 29px; padding: 6px 16px}
+.fr-choices button.yes {opacity: 1}
+.fr-choices.fr-order button {font-size: 22px; padding: 6px 12px; gap: 4px}
+.fr-order .fr-number {margin-inline: .06em}
+
+.fr-page {width: min(706px, calc(100% - 24px)); margin-top: 0}
+.fr-page h1 {font-size: clamp(26px, 4.5vw, 34px); margin-bottom: 10px}
+.fr-task {font-size: clamp(18px, 2.6vw, 21px); text-wrap: balance}
+.fr-work {
+  margin: 18px 0 12px;
+  border: 1.5px solid #cddde8;
+  border-radius: 19px;
+  padding: 20px;
+  background: white;
+}
+.fr-work > * + * {margin-top: 18px}
+.fr-work > .inline-link + .inline-link {display: flex; margin: 4px auto 0}
+.fr-work .fr-diagram {margin: 0}
+.fr-work > .fr-bar > div {height: 64px}
+.fr-work .fr-axis {margin-block: 22px 40px}
+.fr-work .fr-axis + .fr-steps {margin-top: 49px}
+.fr-work button.fr-card {
+  border: 2px solid #cfdeed;
+  border-radius: 14px;
+  padding: 7px 10px;
+  color: var(--edge);
+}
+.fr-work .fr-card:has(.fr-rank) {border-color: var(--edge)}
+.fr-rank {
+  position: absolute;
+  right: -4px;
+  top: -6px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  border: 2px solid white;
+  background: var(--edge);
+  color: white;
+}
+.fr-steps, .fr-signs, .fr-options {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+.fr-steps b {min-width: 105px; font-size: 20px}
+.fr-steps button, .fr-signs button {font-size: 26px; width: 56px; padding: 3px 8px}
+.fr-terms {
+  display: inline-grid;
+  background: #deedff;
+  border-radius: 14px;
+  padding: 7px 10px;
+}
+.fr-terms button {font-size: 30px; width: 62px; min-height: 46px}
+.fr-terms button:first-child {border-bottom: 3px solid currentColor}
+.fr-terms .chosen, .fr-signs .chosen {color: #714005; background: #ffdc87}
+.fr-note {padding: 12px; border-radius: 16px; background: #e3efff; text-wrap: balance}
+.fr-note.solved {background: #d4f5ea; color: #0b6055}
+.fr-note > div {font-size: 25px; line-height: 1.15; font-weight: 950}
+.fr-note svg {display: inline; vertical-align: middle; margin-right: 8px}
+.fr-note p {margin-top: 6px}
+.fr-options {margin-top: 7px; gap: 28px}
+.fr-page .actions {margin-top: 8px}
+.fr-wall {position: relative; --label: 48px}
+.fr-wall:after {
+  content: '';
+  position: absolute;
+  inset: 0 0 0 var(--label);
+  background: linear-gradient(to right, transparent calc(var(--target) - 2px),
+    #dd8617 calc(var(--target) - 2px), #dd8617 calc(var(--target) + 2px),
+    transparent calc(var(--target) + 2px));
+  pointer-events: none;
+}
+.fr-wall button {display: flex; width: 100%; align-items: center; gap: 0; min-height: 36px}
+.fr-wall button b {flex: 0 0 var(--label); text-align: center; font-size: 15px}
+.fr-wall button:nth-child(even) {--edge: #15665b; --shade: #6ad4b3}
+.fr-wall button[aria-pressed=true] b {color: var(--edge)}
+.fr-wall .fr-bar > div {height: 30px; border-radius: 5px; border-width: 1px}
+@media (hover: hover) {
+  .fr-work button.fr-card:not(:disabled):hover {border-color: var(--edge); background: #f3f7ff}
+  .fr-wall button:hover .fr-bar > div, .fr-bar button:hover {box-shadow: inset 0 0 0 3px #17366666}
+  .fr-pie [data-fr]:hover {stroke-width: 2.8px}
+}
+@media (max-width: 600px) {
+  .fr-work {padding: 12px 10px}
+  .fr-card {gap: 5px}
+  .fr-label {width: 43px; font-size: 17px}
+  .fr-label:has(.fr-mixed) {width: 56px}
+  .fr-work button.fr-card {padding: 7px 4px}
+  .fr-choices button.soft {min-width: 64px; padding: 6px 14px; font-size: 24px}
+  .fr-choices.fr-order {display: grid; grid-template-columns: minmax(0, 285px); gap: 8px}
+  .fr-choices.fr-order button {font-size: 21px; min-height: 50px; padding: 3px 10px}
+  .fr-bar {gap: 3px}
+  .fr-steps {gap: 10px}
+  .fr-steps button, .fr-signs button {width: 48px}
+  .fr-steps b {min-width: 88px}
+  .fr-work > .fr-bar > div {height: 54px}
+  .fr-note p {font-size: 16px}
+  .fr-note > div {font-size: 21px}
+  .fr-wall {--label: 37px}
+}

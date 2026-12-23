@@ -1,0 +1,92 @@
+/* The village quest board and daily chest. */
+.quest-art{flex:none;filter:drop-shadow(0 3px 0 #19385924)}
+.quest-title,.quest-link,.quest-stars,.quest-scene,.quest-count,.quest-tasks li,.quest-tasks li>b,.quest-prize,.quest-medal,.quest-parent div{display:flex;align-items:center}
+.quest-title{gap:5px;color:#ffde89;margin-top:2px;font-weight:900}
+.quest-link{width:100%;gap:12px;margin:15px 0 0;padding:5px 17px 6px 11px;background:linear-gradient(110deg,#115764,#104257 80%);
+  color:white;text-align:left;border:1.5px solid #79ddd4;border-radius:20px;box-shadow:0 4px #08244e;line-height:1.2}
+.quest-link.quest-ready{background:linear-gradient(110deg,#402e6e,#2c3775);border-color:#ffdc77}
+.quest-link span:nth-child(2),.quest-medal span{flex:1}
+.quest-link b{font:600 21px/1.1 Fredoka,Nunito,sans-serif}
+.quest-link small{color:#b9f1e8;margin-top:3px}
+.quest-link.quest-ready small{color:#ffdf90}
+.quest-stars{gap:4px}
+.quest-stars i{color:#ffffff40}
+.quest-stars .lit{color:#ffd44b;filter:drop-shadow(0 2px #b26116)}
+.quest-board{padding:22px 26px;margin-top:0}
+.quest-board h1{font-size:33px}
+.quest-scene{text-align:left;padding:12px 21px 10px 10px;gap:16px;border-radius:19px;background:radial-gradient(circle at 85% 9%,#fff7cb 1px,transparent 2px),radial-gradient(circle at 95% 25%,white 1px,transparent 2px),radial-gradient(circle at 20% 65%,#396ca4,#17396d 65%,#172757);color:white;box-shadow:0 4px #0e224a}
+.quest-scene small{color:#ffdf85;font-size:14px;font-weight:950;letter-spacing:.05em}
+.quest-scene h2{font-size:28px;margin:3px 0}
+.quest-scene p,.quest-tasks p{font-size:16px;line-height:1.32}
+.quest-count{gap:11px;margin:10px 2px 5px}
+.quest-count .inline-link{margin-left:auto}
+.quest-count .quest-stars i:not(.lit){color:#ced9e2}
+.quest-tasks{list-style:none;display:grid;gap:9px;margin:0;padding:0}
+.quest-tasks li,.quest-prize,.quest-medal{border-radius:16px;gap:15px;text-align:left}
+.quest-tasks li{padding:12px 15px;background:#fff;border:1px solid #d4e0ec;box-shadow:0 2px #d4e0ec}
+.quest-tasks li.complete{background:#e3f5ed;border-color:#badfce;box-shadow:0 2px #badfce}
+.quest-tasks div,.quest-prize div{flex:1}
+.quest-mark{position:relative;display:grid;place-items:center;background:#e3ecff;color:#304c94;border-radius:14px;width:45px;height:45px}
+.quest-mark i{display:grid;place-items:center;position:absolute;top:-6px;right:-6px;background:#ffcb56;border:1.5px solid #895116;color:#552f0c;border-radius:50%;width:20px;height:20px;font-size:15px;font-weight:1000}
+.complete .quest-mark{background:#c4e9d9;color:#116a58}
+.complete .quest-mark i{background:#107359;color:white;border-color:#e3f5ed}
+.quest-tasks h3,.quest-prize h3{font-size:21px}
+.quest-tasks p,.quest-prize small,.quest-tip,.quest-titles p{color:var(--muted);margin-top:3px}
+.quest-tasks small{margin-top:4px;color:var(--blue)}
+.quest-tasks li>b{color:#096a53;gap:5px}
+.quest-board .primary{border-radius:14px;padding:7px 15px;min-height:40px;white-space:nowrap;font-size:17px}
+.quest-prize{margin-top:14px;padding:6px 17px 6px 8px;background:#f9ebcc;color:#774213}
+.quest-prize.quest-ready{background:#ffe9a4;box-shadow:inset 0 0 0 2px #f1c15a}
+.quest-prize small{color:#6e4b28;font-size:15px}
+.quest-prize .primary{background:#184675;color:#fff;box-shadow:0 4px #0e2642}
+.quest-medal{width:100%;padding:7px 10px;margin-top:6px;gap:9px}
+.quest-medal small{color:var(--muted)}
+.quest-medal strong,.quest-name{font-size:15px;color:#284a85}
+.quest-tip{font-size:14px;margin:11px auto 16px;max-width:438px;text-wrap:balance}
+.quest-titles{padding:11px 16px;text-align:left;border-radius:16px;background:#e5edff}
+.quest-titles summary,.quest-parent summary{font-weight:950;cursor:pointer}
+.quest-titles p{font-size:15px}
+.quest-title-row{display:flex;gap:6px;margin-top:8px}
+.quest-rewind{border-radius:12px;background:white;color:var(--blue);width:44px;flex:none}
+.quest-name{width:100%;padding:10px;border-radius:12px;background:#fff;justify-content:flex-start}
+.quest-name[aria-pressed=true]{background:#184675;color:white}
+.quest-name small{margin-left:auto}
+.quest-parent div{justify-content:space-between;border-top:1px solid #ddd;margin-top:8px;padding-top:8px;gap:8px}
+.quest-parent b{white-space:nowrap}
+.quest-replay{margin-top:6px}
+@media(prefers-reduced-motion:no-preference){
+ .quest-stars .lit{animation:medal-arrive .4s ease-out both}
+ .quest-stars i:nth-child(2){animation-delay:.1s}
+ .quest-stars i:nth-child(3){animation-delay:.2s}
+}
+@media(max-width:550px){
+ .quest-link{gap:8px;padding:6px 10px 6px 6px}
+ .quest-link .quest-art{width:44px;height:44px}
+ .quest-link b{font-size:18px}
+ .quest-link small,.quest-title{font-size:13px}
+ .quest-link .quest-stars{gap:2px}
+ .quest-link .quest-stars svg{width:14px}
+ .quest-board{padding:15px 12px}
+ .quest-board h1{font-size:28px}
+ .quest-scene{gap:7px;padding:12px 10px 12px 4px}
+ .quest-scene .quest-art{width:26%;height:auto}
+ .quest-scene h2{font-size:23px}
+ .quest-scene p,.quest-tasks p{font-size:15px}
+ .quest-tasks li,.quest-prize{padding:11px 9px;gap:10px}
+ .quest-mark{height:34px;width:34px;border-radius:11px}
+ .quest-mark>svg{width:20px}
+ .quest-tasks h3,.quest-prize h3{font-size:18px}
+ .quest-board .primary{font-size:15px;padding:7px 12px}
+ .quest-prize .quest-art{width:52px;height:52px}
+ .quest-prize small{font-size:14px}
+ .quest-tasks li>b{font-size:15px;gap:3px}
+ .quest-medal{padding:6px 0;gap:5px}
+ .quest-medal strong,.quest-medal b{font-size:14px}
+ .quest-medal .winter-medal{width:46px}
+}
+@media(max-width:390px){
+ .quest-link .quest-stars,.quest-tasks button svg,.quest-tasks li>b svg,.quest-medal .i-arrowRight{display:none}
+ .quest-prize{gap:6px}
+ .quest-prize .quest-art{width:43px;height:auto}
+ .quest-title{font-size:12px;line-height:1.1}
+}

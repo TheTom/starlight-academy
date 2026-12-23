@@ -1,0 +1,41 @@
+.tabs,.lesson-map .tabs{max-width:510px}
+.tabs button{gap:7px}
+@media(max-width:545px){
+  .tabs button svg{display:none}
+  .tabs button,.lesson-map .tabs button{font-size:clamp(14px,4vw,18px)}
+}
+.word-menu .drill-list{margin-top:20px}
+.literacy-guide p,.story-rule,.story-lead,.reread,.letter-pairs,.word-strip{margin:16px auto}
+.story-rule,.reread{color:var(--muted)}
+.word-strip,.letter-pairs,.letter-pairs span{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.word-strip b,.letter-pairs span{background:#e2eeff;color:#264d8b;border-radius:12px;padding:5px 12px;font-size:20px}
+.letter-pairs span{font-size:clamp(38px,9vw,58px);gap:0;padding:2px}
+.letter-pairs span svg+svg{color:#157668}
+.story-page,.reread[open],.literacy-guide blockquote{background:#fff;border:1.5px solid #d7e3eb;border-radius:17px;text-align:left;padding:clamp(15px,3vw,25px)}
+.story-page p,.reread p,.literacy-guide blockquote{font:750 clamp(20px,3.5vw,26px)/1.5 Nunito,sans-serif}
+.story-page p+p,.reread p+p{margin-top:5px}
+.story-page{border-left:6px solid #58bfae}
+.story-first .story-page{margin-top:18px}
+.story-first .rule{margin:18px auto}
+.reread summary,.literacy-guide summary{color:#2558a3;cursor:pointer;min-height:36px;line-height:36px}
+.reading-round .read-prompt{font-size:clamp(22px,4vw,30px)}
+.reading-round .choices{display:grid;gap:10px;grid-template-columns:repeat(3,minmax(0,1fr));margin:auto}
+.reading-round .choices button{min-width:0;padding:12px 5px;line-height:1.2}
+.reading-round .story-answers{grid-template-columns:1fr}
+.reading-round .short-answers{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:16px}
+.story-answers button,.short-answers button{font-size:clamp(18px,3vw,22px);min-height:52px}
+.reread:first-child{margin-top:0;color:inherit}
+.reread:first-child[open]{padding:10px 16px 16px;border-left:6px solid #58bfae}
+.reread:first-child p{font-size:clamp(18px,3vw,23px);line-height:1.35}
+.letter-target{font-size:120px;display:grid;place-items:center;margin:12px auto;color:var(--blue)}
+.letter-answers button{font-size:clamp(54px,14vw,90px)}
+.spell-answers button{font-size:clamp(18px,5.4vw,32px)}
+.spell-answers button:disabled:not(.yes){opacity:.65}
+.hear{margin:26px auto}.hear small{margin-top:12px;color:var(--muted)}
+.hear button:disabled{background:#17695f;color:white}
+.reading-round #feedback .actions{margin-top:13px}
+.reading-round .feedback-tip{font-size:19px;line-height:1.42}
+.spell-out{font-size:24px;color:var(--teal)}
+
+.exercise .choices .yes{opacity:1;box-shadow:inset 0 0 0 3px #198269}
+.reading-round #feedback:not(:empty),.fractions-round #feedback:not(:empty){margin-top:17px}

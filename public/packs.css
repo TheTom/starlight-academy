@@ -1,0 +1,25 @@
+.player span { height: auto; min-height: 4.8rem; gap: 5px; text-align: left; }
+.player b { font-weight: 600; min-width: 0; overflow-wrap: anywhere; }
+.player span i { flex: none; }
+.player small { display: block; color: var(--muted); font: 800 clamp(13px,2vw,16px)/1.35 Nunito,sans-serif; margin-top: 4px; }
+.library-link { display: flex; align-items: center; margin: 12px 0; background: #e6f4ff; color: #244e86; }
+.library-link span { display: flex; align-items: center; gap: 5px; justify-content: space-between; flex-wrap: wrap; }
+.library-link small { margin: 0; }
+.pack-library section { margin: 25px 0 3px; text-align: left; }
+.pack-library h2 { font-size: 21px; margin-bottom: 14px; }
+.pack-item { display: flex; text-align: left; width: 100%; background: #ecf3ff; padding: 15px; border: 1px solid #d2e1f8; border-radius: 16px; gap: 12px; margin-top: 10px; }
+.pack-item i { display: grid; place-items: center; background: #d3e3ff; border-radius: 50%; width: 32px; height: 32px; font-style: normal; }
+.pack-item span { flex: 1; }
+.pack-item small { display: block; color: var(--muted); font-size: 14px; margin-top: 2px; }
+.pack-item strong { color: var(--blue); font-size: 14px; }
+.pack-library, .pack-card, .greeting h1 { overflow-wrap: anywhere; }
+.pack-card .tag { margin: 20px 0 10px; }
+.pack-text { margin: 22px auto; max-width: 34ch; font-size: clamp(19px,3vw,24px); line-height: 1.45; }
+.pack-choices { display: grid; gap: 10px; max-width: 420px; margin: auto; }
+.pack-choices button { min-width: 0; padding: 14px; font-size: 20px; }
+.pack-feedback { margin: 15px auto; color: var(--teal); }
+@media (max-width: 480px) {
+  .player span { min-height: 4rem; }
+  .pack-item { padding: 12px 9px; gap: 8px; }
+  .pack-item strong { display: none; }
+}

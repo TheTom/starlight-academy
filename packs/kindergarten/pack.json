@@ -1,0 +1,154 @@
+{
+  "id": "kindergarten",
+  "track": "kindergarten",
+  "title": "Kindergarten at Snow Camp",
+  "lessons": [
+    {
+      "id": "pack-the-sled",
+      "title": "Pack the sled",
+      "intro": "Hold up one finger for each thing you hear. Count your fingers to see how many things go on the sled.",
+      "cards": [
+        {
+          "id": "hats",
+          "prompt": "A red hat and a blue hat. How many hats?",
+          "choices": ["1", "2"],
+          "answer": "2",
+          "explain": "One finger for red. One more for blue. You have 2 hats."
+        },
+        {
+          "id": "bell",
+          "prompt": "One bell goes on the sled. How many bells?",
+          "choices": ["1", "3"],
+          "answer": "1",
+          "explain": "Hold up one finger for the bell. Ding!"
+        },
+        {
+          "id": "cups",
+          "prompt": "A big cup, a small cup and a tiny cup. How many cups?",
+          "choices": ["2", "3"],
+          "answer": "3",
+          "explain": "Big is 1, small is 2, tiny is 3. Each cup counts once."
+        },
+        {
+          "id": "boots",
+          "prompt": "Two red boots and two blue boots. How many boots?",
+          "choices": ["4", "3"],
+          "answer": "4",
+          "explain": "Hold up 2 fingers on each hand. Count them all. There are 4 boots."
+        },
+        {
+          "id": "snacks",
+          "prompt": "Four apples are on the sled. Add one more. How many apples now?",
+          "choices": ["4", "5"],
+          "answer": "5",
+          "explain": "Start at 4 and count one more. Now all 5 fingers are up!"
+        }
+      ]
+    },
+    {
+      "id": "first-sounds",
+      "title": "Listen for the first sound",
+      "intro": "Say the words slowly. Listen to the very first sound. Sun and sock start with the same soft hiss.",
+      "cards": [
+        {
+          "id": "sun",
+          "prompt": "Which word starts like sun?",
+          "choices": ["sit", "hat"],
+          "answer": "sit",
+          "explain": "Stretch out the start of sun and sit. Both begin with the sound of S."
+        },
+        {
+          "id": "mitten",
+          "prompt": "Which word starts like mitten?",
+          "choices": ["dog", "map"],
+          "answer": "map",
+          "explain": "Close your lips and hum. That is the M sound in mitten and map."
+        },
+        {
+          "id": "boot",
+          "prompt": "Which word starts like boot?",
+          "choices": ["fish", "bag"],
+          "answer": "bag",
+          "explain": "Your lips pop open for the B sound at the start of boot and bag."
+        },
+        {
+          "id": "fox",
+          "prompt": "Which word starts like fox?",
+          "choices": ["fan", "log"],
+          "answer": "fan",
+          "explain": "Feel the air come out as you start to say fox and fan. That is the F sound."
+        }
+      ]
+    },
+    {
+      "id": "snow-tracks",
+      "title": "Who was in the snow?",
+      "intro": "Read one line at a time. You can ask someone to read it with you. Point to the word that tells you the answer.",
+      "cards": [
+        {
+          "id": "who-ran",
+          "prompt": "A pup ran in the snow. Who ran?",
+          "choices": ["a cat", "a pup"],
+          "answer": "a pup",
+          "explain": "Find the words “A pup ran.” They tell us who ran."
+        },
+        {
+          "id": "what-fell",
+          "prompt": "A hat fell off the sled. What fell?",
+          "choices": ["a hat", "a cup"],
+          "answer": "a hat",
+          "explain": "Find “A hat fell.” Those words tell us what fell off the sled."
+        },
+        {
+          "id": "what-color",
+          "prompt": "The pup got the red hat. What color was the hat?",
+          "choices": ["blue", "red"],
+          "answer": "red",
+          "explain": "Look just before the word hat. The word red tells its color."
+        },
+        {
+          "id": "where-sat",
+          "prompt": "The pup sat on the sled. Where did the pup sit?",
+          "choices": ["on the sled", "on a rug"],
+          "answer": "on the sled",
+          "explain": "Point to “on the sled.” Those words tell us where the pup sat."
+        }
+      ]
+    },
+    {
+      "id": "warm-up-hands",
+      "title": "Find the bumpy keys",
+      "intro": "On a letter keyboard, feel the little bumps on F and J. Rest your left pointer finger on F and your right pointer finger on J.",
+      "cards": [
+        {
+          "id": "left-key",
+          "prompt": "Which key is home for your left pointer finger?",
+          "choices": ["J", "F"],
+          "answer": "F",
+          "explain": "Feel for the bump on F with your left pointer finger."
+        },
+        {
+          "id": "right-key",
+          "prompt": "Which key is home for your right pointer finger?",
+          "choices": ["J", "F"],
+          "answer": "J",
+          "explain": "Your right pointer finger rests on J. Give it a little tap."
+        },
+        {
+          "id": "left-hand",
+          "prompt": "Which hand should tap F?",
+          "choices": ["Left", "Right"],
+          "answer": "Left",
+          "explain": "Use your left pointer finger for F. Keep your right one on J."
+        },
+        {
+          "id": "both-keys",
+          "prompt": "Lift your hands. Put them back. Which two keys have bumps?",
+          "choices": ["D and K", "F and J"],
+          "answer": "F and J",
+          "explain": "Find F on the left and J on the right. Both pointer fingers are home!"
+        }
+      ]
+    }
+  ]
+}

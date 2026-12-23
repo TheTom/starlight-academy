@@ -1,0 +1,100 @@
+/* Color pairs follow the shared US keyboard in practice.css. */
+.kb-hands{display:flex;gap:10px;align-items:flex-end;justify-content:center;margin:10px auto 0}
+.kb-glove{display:block;height:clamp(104px,15vh,146px);max-width:47%;width:auto;overflow:visible;
+  fill:#dfeaf6;stroke:#204265;stroke-width:2.6;stroke-linejoin:round}
+.kb-glove text{fill:#173755;stroke:none;text-anchor:middle;font:600 18px Fredoka,Nunito,sans-serif}
+.kb-tip0{fill:#ffdfd8}
+.kb-tip1{fill:#f9e6b9}
+.kb-tip2{fill:#ccede2}
+.kb-tip3{fill:#d6e8ff}
+.kb-thumb{fill:#cddff4}
+.kb-lit{fill:#2356be;stroke:#ec9c21;stroke-width:4}
+.kb-lit text{fill:white}
+#keys .kb-seat{outline:2px dashed #2b558a;outline-offset:-3px}
+.kb.page{margin-top:0;padding:22px 26px}
+.kb h1{margin-bottom:8px;font-size:31px}
+.kb-book{max-width:560px}
+.kb-book .kb-hands{margin:8px auto 10px}
+.kb-book small{color:var(--muted)}
+.kb-lead{font-size:19px;line-height:1.3;text-wrap:pretty}
+.kb-tabs,.kb-tools,.kb-progress,.kb-menu button,.kb-picks,.kb-line{display:flex;justify-content:center;align-items:center;gap:12px}
+.kb-tabs{border-radius:28px;background:#e0ebf7;margin:15px auto 0;gap:3px;padding:5px}
+.kb-tabs button{flex:1;border-radius:22px;color:#295784;min-height:41px}
+.kb-tabs [aria-pressed=true]{background:#1f579b;color:white;box-shadow:0 2px 0 #133f70}
+.kb-menu{display:grid;gap:10px;margin:15px auto}
+.kb-menu button{text-align:left;border:2px solid #c7dded;border-radius:16px;padding:8px 14px;
+  background:#f8fcff;box-shadow:0 2px #b5cddd;line-height:1.2}
+.kb-menu button span{flex:1}
+.kb-menu button i{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#e4f0ff;color:#204e92}
+.kb-menu button.kb-next{background:#fff0c7;border-color:#f0be5b;box-shadow:0 2px #dfa237}
+.kb-menu .kb-next i{background:var(--gold);color:#643d09}
+.kb-menu .kb-done i{background:#13786e;color:white}
+.kb-menu small{font-weight:800;margin-top:3px;white-space:pre-wrap}
+.kb-progress{color:var(--teal);font-size:15px}
+.kb-progress .meter{flex:1;background:#deebf7;height:10px}
+.kb-progress .meter span{background:var(--teal)}
+.kb-tools{margin:8px auto 12px;gap:18px}
+.kb-tools .primary{font-size:17px;padding:9px 16px;min-height:42px}
+.kb-quiz .kb-lead{font-size:24px;margin:20px auto 24px}
+.kb-lead strong{display:inline-block;border-radius:10px;padding:5px 14px;background:#ffdf8d;color:#503618;font-size:1.15em}
+.kb-picks button{flex:1;flex-direction:column;font-size:18px;min-height:146px;align-self:stretch;background:#fff;
+  border:2px solid #c7dded;border-radius:18px;padding:12px 6px;box-shadow:0 3px #b2cce6}
+.kb-picks .kb-glove{max-width:100%;height:auto;width:132px}
+.kb-picks kbd{font:600 18px/1.2 Fredoka,Nunito,sans-serif;padding:3px 9px;border-radius:7px;
+  background:#e0edff;box-shadow:0 2px #a4bfdb}
+.kb-hint{margin:20px auto 4px;background:#e0edff;border-radius:14px;color:#204e92;padding:12px}
+.kb-drill{width:min(785px,calc(100% - 28px))}
+.kb-drill .kb-lead{max-width:580px;margin:auto}
+.kb-line{gap:8px;margin:10px auto 9px;font:600 27px/1.4 Fredoka,Nunito,sans-serif}
+.kb-line span{border-radius:10px;background:#e2edf7;padding:1px 10px;min-width:38px}
+.kb-line .kb-aim{color:#4f2c00;background:var(--gold);box-shadow:0 3px 0 #d89523}
+.kb-line .kb-hit{background:#cbede1;color:#116459}
+.kb-cue{font-size:19px;line-height:1.35;color:var(--teal);font-weight:900}
+.kb-error{color:#a33925}
+.kb #keys,.type-ex #keys{--unit:clamp(18px,min(6.1vw,5.9vh),48px);margin:14px auto 10px}
+.kb #keys{margin-bottom:0}
+.kb #keys .row{margin-bottom:calc(var(--space) + 1px)}
+@media(hover:hover){
+  .kb-picks button:hover,.kb-menu button:hover{border-color:#608bb9}
+}
+@media(max-height:820px){
+  .kb.page{padding-block:15px}
+  .kb h1{font-size:27px;margin-bottom:5px}
+  .kb-book .kb-glove{height:88px}
+  .kb-menu button{padding-block:5px}
+  .type-ex .target{margin:9px auto 5px;font-size:29px}
+  .type-ex .target.short{font-size:40px}
+  .type-ex .typing-tools{margin-top:6px}
+  .type-ex #keys,.kb #keys{--unit:min(6.2vw,5.65vh);margin:10px auto 3px}
+  #keys .kb-glove{height:min(14vh,108px)}
+  #keys .kb-hands{margin-top:8px}
+}
+@media(max-height:715px) and (min-width:661px){
+  [data-view=practice]:has(.type-ex) .top,[data-view=page]:has(.kb-drill) .top{padding-block:10px}
+  .type-ex #keys,.kb #keys{--space:4px;--unit:min(6.1vw,5.2vh)}
+  .type-ex .target{font-size:26px}.type-ex .target.short{font-size:32px}
+  .type-ex .meter{margin:8px auto}
+  .kb-drill .kb-lead{font-size:17px}
+  .kb-line{font-size:21px;margin:7px auto}
+}
+@media(max-width:660px){
+  .kb.page{padding:16px 12px}
+  .kb h1{font-size:26px}
+  .kb-quiz .kb-lead{font-size:21px}
+  .kb-tools{gap:10px}
+  .kb-tools .primary{font-size:15px;padding:6px 10px}
+  .kb .inline-link,.kb-tabs button{font-size:15px;gap:5px}
+  .kb-picks{gap:6px}
+  .kb-picks button{font-size:15px;line-height:1.16;padding:12px 4px;min-height:0}
+  .kb-menu button{font-size:16px;gap:9px;padding:8px}
+  .kb-lead,.kb-cue{font-size:17px}
+  .kb #keys,.type-ex #keys{--unit:6.4vw}
+  .kb-line{gap:5px;font-size:22px}
+  .kb-line span{padding:2px 6px;min-width:32px}
+  .type-ex .target{font-size:24px}
+}
+@media(max-width:360px){
+  .kb-tools{gap:7px}
+  .kb-tools button svg{display:none}
+  .kb-picks button{font-size:14px}
+}

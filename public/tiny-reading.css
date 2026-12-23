@@ -1,0 +1,48 @@
+/* Short read-along lessons and the line reader in Bear’s regular stories. */
+.tiny.page{margin:0 auto;padding:22px clamp(14px,4vw,30px) 24px;max-width:570px}
+.tiny .tiny-bar,.tiny-row,.tiny-book,.tiny-pair,.tiny-answer,.read-along{display:flex;align-items:center}
+.tiny.page h1{margin-bottom:8px;font-size:clamp(27px,5vw,34px)}
+.tiny-lessons{display:grid;gap:11px;margin:17px auto}
+.tiny-row{gap:13px;width:100%;text-align:left;padding:7px 16px;background:white;border:2px solid #e4ddce;border-radius:18px;box-shadow:0 3px #e4ddce}
+.tiny-row b{flex:1;font:600 21px/1.12 Fredoka,Nunito,sans-serif}
+.tiny-row.tiny-ready{background:#fff1c6;border-color:#f4bd55;box-shadow:0 3px #d29439}
+.tiny .pic-icon,.tiny-color{width:48px;height:48px;flex:none}
+.tiny-color{display:inline-block;border-radius:50%;box-shadow:inset 0 -4px #10234627,inset 0 0 0 2px #142e5f3b;position:relative}
+.tiny-color::before{content:"";position:absolute;background:#ffffff99;left:19%;top:17%;width:26%;height:16%;transform:rotate(-32deg);border-radius:50%}
+.tiny-row .pic-icon,.tiny-row .tiny-color{width:38px;height:38px}
+.tiny-row .i-check,.tiny-row small{color:#10605e}
+.tiny-bar{justify-content:space-between;color:var(--teal);font-size:16px;font-weight:900}
+.tiny-book{margin:10px auto 22px;gap:8px;flex-direction:column;padding:16px;background:#fff;border:2px solid #e6d9c2;border-left:6px solid #248478;border-radius:16px;box-shadow:0 3px #fff,0 5px #e3d5bf}
+.tiny-line,.tiny-word{font:850 clamp(23px,4.5vw,30px)/1.44 Nunito,sans-serif}
+.tiny-line{width:100%;text-align:left;padding:6px 8px}
+button.tiny-line{display:block;color:#174475;background:#e3f0ff;border-radius:12px;min-height:56px;padding:10px 13px;border:2px solid #c2dbf4}
+.tiny-selected{background:#def5ec;border-radius:10px}
+.tiny-line mark,.tiny-word{color:#543507;background:#ffdb72;padding:0 4px;border-radius:6px}
+.tiny-word{font-size:inherit;min-height:44px;vertical-align:baseline;display:inline-block;background:var(--gold);border:2px solid #eba92e;border-radius:10px;box-shadow:0 3px #c48726}
+.tiny h2{font-size:clamp(22px,4.4vw,27px);text-wrap:balance;margin:12px auto 15px}
+.tiny-answer{margin:13px auto 16px;gap:12px;justify-content:center;font:600 28px/1.22 Fredoka,Nunito,sans-serif;color:#116b60}
+.tiny-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px auto 14px}
+.tiny-pair button{font-size:clamp(22px,4.2vw,27px);line-height:1.25;flex-direction:column;padding:14px 4px;min-height:70px}
+.tiny-pair .pic-icon,.tiny-pair .tiny-color{height:60px;width:60px}
+.tiny-tip{font-size:19px;line-height:1.25;color:#35557b;margin:12px auto}
+.tiny .primary{margin:6px auto}
+.tiny .primary+.inline-link{display:flex;margin:8px auto 0}
+.read-along{justify-content:flex-start;text-align:left;gap:9px;width:100%;border-radius:10px;font:inherit;padding:3px 5px;min-height:42px}
+.read-along .i-sound{color:#275795;flex-shrink:0}
+.read-along.on{background:#ffe6a1}
+@media(hover:hover){
+  .tiny-row:hover,button.tiny-line:hover,.read-along:not(:disabled):hover{background:#fff1c6}
+}
+@media(max-width:540px){
+  .tiny.page{padding-top:16px}
+  .tiny-row{gap:9px;padding:7px 9px}
+  .tiny-row b{font-size:19px}
+  .tiny-book{padding:10px}
+  .tiny-line{font-size:clamp(20px,5.7vw,25px)}
+  .tiny-pair button{font-size:21px}
+  .tiny .primary{font-size:17px}
+  .tiny-tip{font-size:17px}
+  .tiny-lessons{gap:10px;margin:12px auto}
+  .tiny-bar{font-size:15px}
+  .read-along{padding:3px;gap:7px}
+}

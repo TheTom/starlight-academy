@@ -1,0 +1,147 @@
+.lesson .ls-library {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px; margin-top:20px;
+}
+.lesson .ls-topic {
+  border:1.5px solid #dae3eb; background:white; border-radius:16px;
+  min-height:64px; padding:10px 12px; text-align:left; justify-content:flex-start;
+  font-size:17px; gap:11px; line-height:1.18;
+}
+.lesson .ls-topic:hover {border-color:#548ace; transform:translateY(-2px)}
+.lesson .ls-topic b {
+  display:grid; place-items:center; width:45px; height:41px; flex:none;
+  border-radius:12px; font:600 19px Fredoka,sans-serif;
+  color:#265897; background:#e2edff;
+}
+.lesson .ls-topic:nth-child(4n+2) b, .lesson .ls-topic:nth-child(4n+3) b {
+  color:#136257; background:#d9f3e9;
+}
+.lesson .ls-topic svg {flex:none; margin-left:auto; color:#54749c}
+.lesson .ls-progress,.lesson .ls-directions,.lesson .ls-model,.lesson .ls-feedback {
+  display:flex; align-items:center; justify-content:center;
+}
+.lesson .ls-progress {gap:7px; margin:0 auto 16px}
+.lesson .ls-progress i {background:#d1ddea; border-radius:20px; width:28px; height:8px}
+.lesson .ls-progress i.past {background:#43a28c}
+.lesson .ls-progress i.active {background:var(--blue); width:42px}
+.lesson .ls-directions {font-size:clamp(18px,3.9vw,21px); gap:14px; margin:0 auto 18px; max-width:530px}
+.lesson .ls-read {background:#e0edff; color:#23568e; width:42px; height:42px; flex:none; border-radius:50%}
+.lesson .ls-model {
+  border-radius:21px; border:2px solid #dceaf7; padding:20px 12px; flex-direction:column;
+  background:#f2f8ff; min-height:170px; gap:12px;
+  font:600 clamp(27px,6vw,36px)/1.15 Fredoka,Nunito,sans-serif;
+}
+.lesson .ls-sum {font-variant-numeric:tabular-nums; letter-spacing:.015em}
+.lesson .ls-model i {font-style:normal}
+.lesson .ls-stars {display:grid; grid-template-columns:repeat(5,1fr); gap:7px}
+.lesson .ls-stars + .ls-stars {margin-top:2px}
+.lesson .ls-stars i {
+  display:grid; place-items:center; border-radius:12px; position:relative;
+  width:clamp(32px,9vw,46px); height:clamp(32px,9vw,46px);
+}
+.lesson .ls-stars svg {width:85%; height:85%}
+.lesson .ls-stars .blue {color:var(--blue); background:#deebff}
+.lesson .ls-stars .gold {color:#eb9613; background:#fff0c7}
+.lesson .ls-stars .blank {border:2px dashed #86a2c6}
+.lesson .ls-stars .blank svg {display:none}
+.lesson .ls-stars .gone {background:#e5ebf2; color:#bac7d6}
+.lesson .ls-stars .gone::after {
+  content:''; position:absolute; width:100%; height:4px;
+  background:#a43c4b; border-radius:5px; transform:rotate(-45deg);
+}
+.lesson .ls-line {display:flex; width:min(98%,418px); align-items:center; gap:4px}
+.lesson .ls-line b {
+  background:white; font-weight:600; flex:1; border-radius:10px;
+  padding:7px 0; font-size:.85em;
+}
+.lesson .ls-line .here,.lesson .ls-bond b,.lesson .ls-columns b {color:white; background:var(--blue)}
+.lesson .ls-line .there {background:var(--gold)}
+.lesson .ls-bond {position:relative; display:grid; justify-items:center; gap:19px}
+.lesson .ls-bond b,.lesson .ls-bond i {
+  width:1.72em; height:1.72em; font-weight:600; display:grid; place-items:center;
+  border-radius:50%; position:relative; z-index:1;
+}
+.lesson .ls-bond div {display:flex; gap:1.05em}
+.lesson .ls-bond i,.lesson .ls-bar i {background:#cbeee5; color:#185d58}
+.lesson .ls-bond i+i,.lesson .ls-bar i+i {background:#ffe19b; color:#6e4910}
+.lesson .ls-bond::before,.lesson .ls-bond::after {
+  position:absolute; content:''; height:4px; width:2.25em; background:#5b7bae;
+  left:50%; top:30%; transform-origin:left; transform:rotate(54deg);
+}
+.lesson .ls-bond::after {transform:rotate(126deg)}
+.lesson .ls-bar {width:min(100%,390px); font-size:.86em}
+.lesson .ls-bar b {display:block; padding:5px; border-bottom:3px solid var(--ink); font-weight:600}
+.lesson .ls-bar div {display:flex; margin-top:8px}
+.lesson .ls-bar i {padding:9px 0; border-radius:9px 0 0 9px}
+.lesson .ls-bar i+i {flex:1; margin-left:3px; border-radius:0 9px 9px 0}
+.lesson .ls-array,.lesson .ls-array div {display:grid; gap:5px}
+.lesson .ls-array div {grid-auto-flow:column}
+.lesson .ls-array .blue+.gold {margin-top:5px}
+.lesson .ls-array i {width:clamp(13px,3.8vw,22px); height:clamp(13px,3.8vw,22px); border-radius:50%; background:var(--blue)}
+.lesson .ls-array .gold i {background:#eca019}
+.lesson .ls-columns {display:flex; gap:6px; width:min(100%,360px)}
+.lesson .ls-columns div {flex:1}
+.lesson .ls-columns span {font:850 clamp(13px,3vw,17px) Nunito,sans-serif; display:block; margin-bottom:7px}
+.lesson .ls-columns b {display:block; padding:11px 0; border-radius:12px; font-weight:600}
+.lesson .ls-columns div:first-child b {background:#226b70}
+.lesson .ls-columns div:last-child b {background:#ffdc89; color:#604215}
+.lesson .ls-div {
+  display:grid; grid-template-columns:1.3em 3.3em; font-family:ui-monospace,Menlo,monospace;
+  font-weight:700; letter-spacing:.24em; text-indent:.24em; line-height:1.5;
+}
+.lesson .ls-div b {grid-column:2; color:var(--teal)}
+.lesson .ls-div i {border:solid var(--ink); border-width:3px 0 0 3px; border-radius:7px 0 0}
+.lesson .ls-div span {align-self:center}
+.lesson .ls-options {margin:16px 0 12px}
+.lesson .ls-options button {min-width:70px; font:600 27px/1.2 Fredoka,Nunito,sans-serif; padding:10px 14px}
+.lesson .ls-feedback {color:var(--muted); gap:6px; margin:16px auto 4px; font-weight:800}
+.lesson .ls-feedback:empty {display:none}
+.lesson .ls-feedback.solved {color:var(--teal); font-size:19px}
+.lesson .ls-feedback.retry {color:#9e441f}
+.lesson .ls-feedback svg {flex:none}
+.lesson .ls-exit {margin-top:6px}
+.lesson .ls-word {display:flex; justify-content:center; flex-wrap:wrap; gap:2px; font-family:ui-monospace,Menlo,monospace}
+.lesson .ls-word i {padding:3px 2px; font-size:clamp(17px,4vw,32px)}
+.lesson .ls-word .now {background:var(--gold); border-radius:6px; box-shadow:0 3px 0 #ae711a}
+.lesson .ls-word .done {color:var(--teal)}
+.lesson .ls-keyboard {width:min(100%,480px); display:grid; gap:7px}
+.lesson .ls-keyboard > div {display:flex; justify-content:center; gap:4px}
+.lesson .ls-keyboard span,.lesson .ls-keyboard button {
+  background:white; color:#345577; border-radius:8px; box-shadow:0 3px 0 #c5d6ed;
+  display:grid; place-items:center; flex:1; height:clamp(29px,7vw,42px);
+  font:900 clamp(13px,3vw,20px) Nunito,sans-serif;
+}
+.lesson .ls-keyboard > div:last-child > :nth-child(2) {flex:2}
+.lesson .ls-keyboard .ls-lit {color:var(--ink); background:var(--gold); box-shadow:0 3px 0 #d88e2d}
+@media (max-width:560px) {
+  .lesson .ls-library {grid-template-columns:1fr}
+  .lesson .ls-model {padding:15px 7px}
+  .lesson .ls-directions {gap:8px}
+  .lesson .ls-keyboard > div {gap:3px}
+  .lesson .ls-options {gap:9px}
+  .lesson .ls-options button {min-width:57px; padding:9px 10px}
+}
+.lesson .ls-goal {font:800 17px Nunito,sans-serif; color:var(--muted)}
+.lesson .ls-goal b {color:var(--ink); font-weight:950}
+.lesson .ls-editor {
+  width:min(100%, 258px); min-height:2.85em; padding:.2em .55em;
+  font:700 clamp(34px,7vw,46px)/1.2 ui-monospace,Menlo,monospace;
+  letter-spacing:.12em; text-align:left; background:#fff; cursor:text;
+  border:2px solid #bccfe6; border-radius:14px; margin:2px auto;
+}
+.lesson .ls-editor:focus {outline:3px solid #6698e3; outline-offset:2px}
+.lesson .ls-editor b {color:#b4432f; background:#ffefe6; border-radius:7px}
+.lesson .ls-caret {display:inline-block; height:1em; width:0; vertical-align:-.15em; position:relative}
+.lesson .ls-caret::after {content:''; position:absolute; left:-.1em; width:4px; background:var(--blue); height:100%; border-radius:3px}
+.lesson .ls-edits {display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:5px 0}
+.lesson .ls-edits > * {
+  display:grid; place-items:center; min-height:44px; min-width:46px;
+  padding:7px 12px; font:900 17px Nunito,sans-serif; border-radius:11px;
+  background:white; box-shadow:0 3px 0 #c5d6ed; color:#425c7a;
+}
+.lesson .ls-edits > :nth-child(-n+2) {font-size:22px}
+.lesson .ls-edits .ls-lit {background:var(--gold); color:var(--ink); box-shadow:0 3px 0 #d88e2d}
+@media(max-width:450px) {
+  .lesson .ls-edits {display:grid; grid-template-columns:1fr 1fr; width:100%}
+  .lesson .ls-edits > * {font-size:15px; padding:7px 3px}
+}

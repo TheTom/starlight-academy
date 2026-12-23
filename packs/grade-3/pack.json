@@ -1,0 +1,175 @@
+{
+  "id": "grade-3",
+  "track": "grade-3",
+  "title": "Grade 3 at the Winter Fair",
+  "lessons": [
+    {
+      "id": "cocoa-stand",
+      "title": "Stock the cocoa stand",
+      "intro": "For equal groups, multiply the number of groups by the size of each group. To find 6 × 4, try 5 × 4 and add one more group of 4.",
+      "cards": [
+        {
+          "id": "mugs",
+          "prompt": "There are 6 trays with 7 mugs on each tray. How many mugs are there?",
+          "choices": ["36", "42", "48"],
+          "answer": "42",
+          "explain": "Five trays hold 5 × 7 = 35 mugs. Add 7 for the last tray. That makes 42."
+        },
+        {
+          "id": "cookies",
+          "prompt": "A baker sets out 8 plates of 6 cookies each. How many cookies is that?",
+          "choices": ["48", "46", "54"],
+          "answer": "48",
+          "explain": "Start with 4 × 6 = 24 cookies. Double that for 8 plates. You get 48 cookies."
+        },
+        {
+          "id": "marshmallows",
+          "prompt": "Each bag holds 8 marshmallows. How many marshmallows fill 9 bags?",
+          "choices": ["64", "80", "72"],
+          "answer": "72",
+          "explain": "Ten bags hold 80. Take away one bag of 8 to find 9 × 8 = 72."
+        },
+        {
+          "id": "spoons",
+          "prompt": "The stand has 11 bundles of 7 spoons each. How many spoons are there?",
+          "choices": ["70", "77", "87"],
+          "answer": "77",
+          "explain": "Ten bundles have 70 spoons. One more bundle gives you 70 + 7 = 77."
+        },
+        {
+          "id": "tickets",
+          "prompt": "There are 12 strips of cocoa tickets. Each strip has 9 tickets. How many tickets can you sell?",
+          "choices": ["108", "99", "118"],
+          "answer": "108",
+          "explain": "Split 12 into 10 and 2. The first 10 strips have 90 tickets. The last 2 have 18. Together they make 108."
+        }
+      ]
+    },
+    {
+      "id": "snack-sharing",
+      "title": "Share the snacks",
+      "intro": "The bottom number tells how many equal parts make a whole. The top number counts the parts you have. Compare snacks of the same size.",
+      "cards": [
+        {
+          "id": "name-the-share",
+          "prompt": "A granola bar is cut into 6 equal pieces. You take 2. What fraction of the bar did you take?",
+          "choices": ["6/2", "2/4", "2/6"],
+          "answer": "2/6",
+          "explain": "There are 6 equal parts in the whole bar. You took 2 of those parts, so your share is 2/6."
+        },
+        {
+          "id": "same-size-parts",
+          "prompt": "Two equal pies are cut into eighths. Which serving has more pie?",
+          "choices": ["5/8", "3/8", "They are equal"],
+          "answer": "5/8",
+          "explain": "Every slice is the same size. Five eighths is two more slices than three eighths."
+        },
+        {
+          "id": "same-part-count",
+          "prompt": "Two equal loaves are cut into fourths and sixths. Which share has more bread?",
+          "choices": ["3/6", "3/4", "They are equal"],
+          "answer": "3/4",
+          "explain": "Each fourth is bigger than each sixth of the same loaf. Taking 3 of the bigger pieces gives you more bread."
+        },
+        {
+          "id": "fill-the-tray",
+          "prompt": "Brownies cover 6 of the 6 equal spaces on a tray. What does 6/6 mean?",
+          "choices": ["Half a tray", "Two trays", "One whole tray"],
+          "answer": "One whole tray",
+          "explain": "All 6 spaces are full. Six sixths make one whole."
+        },
+        {
+          "id": "equal-shares",
+          "prompt": "Half of a fruit strip is left. If the whole strip had 8 equal sections, how many sections are left?",
+          "choices": ["4", "6", "2"],
+          "answer": "4",
+          "explain": "Split 8 into two equal groups of 4. One group is half the strip, so 1/2 and 4/8 name the same share."
+        }
+      ]
+    },
+    {
+      "id": "lost-and-found",
+      "title": "Sort the lost and found",
+      "intro": "Use dictionary order to file the tags. Compare letters from left to right until two letters differ. A guide word marks the first or last entry on a page.",
+      "cards": [
+        {
+          "id": "first-letter",
+          "prompt": "Which tag comes first in dictionary order?",
+          "choices": ["scarf", "boots", "mittens"],
+          "answer": "boots",
+          "explain": "Compare the first letters. B comes before M and S, so file “boots” first."
+        },
+        {
+          "id": "tied-start",
+          "prompt": "Which tag comes first when all three begin with “sk”?",
+          "choices": ["skate", "skirt", "sky"],
+          "answer": "skate",
+          "explain": "Skip the matching letters s and k. Compare a, i and y. The letter a comes first."
+        },
+        {
+          "id": "shorter-word",
+          "prompt": "Which pair is in dictionary order?",
+          "choices": ["snowman, snow", "snowball, snow", "snow, snowshoe"],
+          "answer": "snow, snowshoe",
+          "explain": "All four letters in snow match the start of snowshoe. The shorter word comes first when all its letters match."
+        },
+        {
+          "id": "guide-words",
+          "prompt": "A dictionary page starts with “sled” and ends with “sock”. Which word belongs on that page?",
+          "choices": ["scarf", "snow", "soup"],
+          "answer": "snow",
+          "explain": "After the s, compare l, n and o. The n in snow falls between the l in sled and the o in sock."
+        },
+        {
+          "id": "meaning-in-context",
+          "prompt": "A note says, “I left my gloves on the bench beside the rink.” What does bench mean here?",
+          "choices": ["A long seat", "To keep a player out of a game", "A sheet of ice"],
+          "answer": "A long seat",
+          "explain": "The words “on the bench” tell you the gloves were resting on something. A long seat fits that clue."
+        }
+      ]
+    },
+    {
+      "id": "chess-tent",
+      "title": "Take a turn at the chess tent",
+      "intro": "Picture an empty chessboard. Files go up and down. Ranks go across. Diagonals run from corner to corner of each square. Try tracing each move with a finger.",
+      "cards": [
+        {
+          "id": "rook",
+          "prompt": "Which piece can slide any distance along a rank or file but never moves diagonally?",
+          "choices": ["Bishop", "Knight", "Rook"],
+          "answer": "Rook",
+          "explain": "A rook goes straight up, down or sideways. It stops when another piece blocks the path."
+        },
+        {
+          "id": "bishop",
+          "prompt": "Which piece can slide only on diagonals and always stays on the same color square?",
+          "choices": ["Bishop", "Queen", "King"],
+          "answer": "Bishop",
+          "explain": "A bishop moves from one corner to the next along a diagonal. Every square on that path is the same color."
+        },
+        {
+          "id": "knight",
+          "prompt": "Which piece can jump over other pieces and land two squares up and one square to the right?",
+          "choices": ["Rook", "Knight", "Pawn"],
+          "answer": "Knight",
+          "explain": "Trace a tall L. The knight jumps straight to its landing square, even if other pieces are in the way."
+        },
+        {
+          "id": "queen",
+          "prompt": "Which piece can slide three squares sideways on one turn and three squares diagonally on the next?",
+          "choices": ["King", "Rook", "Queen"],
+          "answer": "Queen",
+          "explain": "The queen can move like a rook or a bishop. Choose one clear, straight path for each turn."
+        },
+        {
+          "id": "checkmate",
+          "prompt": "A king is in check. No legal move can get that king out of check. What happened?",
+          "choices": ["Stalemate", "Checkmate", "Castling"],
+          "answer": "Checkmate",
+          "explain": "Checkmate wins the game for the side giving check. In stalemate the player has no legal move, but the king is safe."
+        }
+      ]
+    }
+  ]
+}

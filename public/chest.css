@@ -1,0 +1,92 @@
+/* The chest and the reward labels share the same horizon at 74% height. */
+[data-view=chest] .world{display:none}
+.chest-stage{
+  isolation:isolate;position:relative;height:100vh;height:100dvh;min-height:555px;
+  overflow:hidden;background:#112757 url(chest-sky.svg) center center/max(100%,120vh) 100% no-repeat;
+  color:white;text-align:center;container-type:size;
+}
+.chest-stage:before{content:'';position:absolute;inset:0;
+  background:linear-gradient(#040f31a3,transparent 16%,transparent 74%,#07163bb5 90%,#041237ee),
+  radial-gradient(ellipse 46% 49% at 50% 30%,#04113975,transparent)}
+.chest-stage canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.chest-nav,.chest-nav>div,.chest-bottom>div,.chest-badges,.chest-eyebrow{
+  display:flex;align-items:center;justify-content:center;gap:14px}
+.chest-nav{position:relative;z-index:2;justify-content:space-between;
+  padding:max(env(safe-area-inset-top),clamp(14px,3vh,26px)) clamp(13px,3vw,46px) 0}
+.chest-nav .glass,.chest-again{background:#071739aa;border-color:#d1ecff60}
+.chest-stage button:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.chest-intro,.chest-heading,.chest-bottom,.chest-badges{position:absolute;left:0;right:0}
+.chest-intro,.chest-heading,.chest-bottom{font-weight:900;text-shadow:0 3px 6px #070e37,0 0 22px #020d39}
+.chest-intro{top:14.5%}
+.chest-eyebrow{font-size:clamp(13px,2.25vh,22px);letter-spacing:.18em;text-transform:uppercase;font-weight:1000;color:#fff3c8}
+.chest-eyebrow:before,.chest-eyebrow:after{content:'';height:2px;width:min(76px,10vw);background:linear-gradient(90deg,transparent,#ffde89)}
+.chest-eyebrow:after{transform:rotate(180deg)}
+.chest-heading{top:22%}
+.title-only .chest-heading{top:28%}
+.chest-stage h2,.chest-stage h1{
+  font:800 clamp(30px,min(9vh,9vw),105px)/1.08 Fraunces,Georgia,serif;letter-spacing:-.033em;
+  color:#fff9eb;margin:.09em auto 0;max-width:97%;text-wrap:balance}
+.chest-stage h1{font-size:clamp(29px,min(10.8vh,9.7vw),114px);
+  background:linear-gradient(#fffcee 25%,#fff7b6 51%,#ffcb50 84%);color:transparent;
+  -webkit-background-clip:text;background-clip:text;text-shadow:none;
+  filter:drop-shadow(0 4px 0 #813715) drop-shadow(0 6px 9px #071233) drop-shadow(0 0 27px #f7b32655);
+  padding:0 .02em .1em}
+.chest-badges{top:44%;transform:translateY(-50%);padding:0 12px}
+.chest-medal{
+  position:relative;isolation:isolate;background:linear-gradient(105deg,#2a4283ee,#112457f7);transition:filter .2s;
+  padding:4px 17px 4px 8px;text-align:left;border:2px solid #ffe38b;border-radius:20px;
+  box-shadow:0 4px #08204c,0 0 20px #fff2a135,inset 0 0 17px #8eadff38;
+  font:600 clamp(18px,3vh,27px)/1.05 Fredoka,Nunito,sans-serif;gap:11px}
+.chest-medal small{color:#ffe08e;text-transform:uppercase;font:950 clamp(11px,1.55vh,14px) Nunito,sans-serif;letter-spacing:.075em;margin-bottom:3px}
+.chest-medal .winter-medal{width:clamp(45px,8vh,84px)}
+.chest-medal .i-arrowRight{margin-left:3px}
+.chest-bottom{bottom:3.5%}
+.chest-bottom p{margin:0 auto 12px;font-size:clamp(15px,2.1vh,21px)}
+.chest-bottom .chest-credit{
+  display:inline-flex;align-items:center;gap:7px;padding:4px 15px;border-radius:22px;
+  background:#071739e6;box-shadow:inset 0 0 0 1px #ffdf875c}
+.chest-credit b,.chest-credit svg{color:#ffe08e}
+.chest-credit b{font-size:1.15em}
+.chest-bottom .primary{color:var(--ink);min-height:48px}
+.chest-again{min-height:48px;border-radius:17px}
+.chest-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-height:670px){
+ .chest-stage h1{font-size:min(9.1vh,9.7vw)}
+ .chest-bottom{bottom:2.8%}
+ .chest-bottom p{margin-bottom:7px}
+ .chest-nav{padding-top:10px}
+}
+@media(max-width:600px){
+ .chest-stage{background-size:max(100%, 89vh) 100%}
+ .chest-nav>div,.chest-bottom>div,.chest-badges,.chest-eyebrow{gap:8px}
+ .chest-eyebrow{font-size:13px}
+ .chest-stage h1,.chest-stage h2{margin-top:6px}
+ .chest-intro{top:17.4%}
+ .chest-heading{top:24%}
+ .chest-medal{padding:5px 10px 5px 6px;gap:7px}
+ .chest-badges:has(>.chest-medal:nth-child(2)) .chest-medal{font-size:15px;padding:5px 7px 5px 2px;gap:4px}
+ .chest-badges:has(>.chest-medal:nth-child(2)) .chest-medal .i-arrowRight{display:none}
+ .chest-badges:has(>.chest-medal:nth-child(2)) .winter-medal{width:39px}
+ .chest-badges:has(>.chest-medal:nth-child(2)) small{font-size:10px}
+ .chest-medal .winter-medal{width:55px}
+ .chest-nav .glass:not(.round-btn),.chest-bottom button{padding:8px 15px;font-size:16px}
+ .chest-bottom{bottom:max(env(safe-area-inset-bottom),4%)}
+}
+@media(max-height:554px){
+ .chest-stage{min-height:320px}
+ .chest-nav{padding-top:7px}
+ .chest-nav .glass,.chest-bottom button{min-height:38px;padding:5px 13px;font-size:15px}
+ .chest-nav .glass.round-btn{width:38px;padding:0}
+ .chest-bottom p{display:none}
+ .chest-bottom .chest-credit{font-size:14px;padding:1px 10px;margin-bottom:4px}
+ .chest-eyebrow{font-size:11px}
+ .chest-stage h1,.chest-stage h2{font-size:min(8.5vh,8vw);margin-top:1px}
+ .chest-heading{top:21%}
+ .chest-intro{top:13%}
+ .chest-medal{font-size:15px;padding:2px 9px 2px 4px;border-radius:14px;gap:6px}
+ .chest-medal small{font-size:10px;margin-bottom:1px}
+ .chest-medal .winter-medal{width:36px}
+}
+@media(forced-colors:active){
+ .chest-stage h1{color:CanvasText;filter:none}
+}
